@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MEA Weekly Performance Report • Linda Hijab • 01 Apr – 30 Apr 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600&display=swap");
+
+      body {
+        font-family: "Inter", system_ui, sans-serif;
+      }
+
+      .font-display {
+        font-family: "Space Grotesk", "Inter", sans-serif;
+        font-weight: 600;
+      }
+
+      .mea-gradient {
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      }
+
+      .section-header {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: #0f172a;
+        letter-spacing: -0.025em;
+      }
+
+      .metric-card {
+        transition:
+          transform 0.2s cubic-bezier(0.4, 0.0, 0.2, 1),
+          box-shadow 0.2s;
+      }
+
+      .metric-card:hover {
+        transform: translateY(-2px);
+        box-shadow:
+          0 10px 15px -3px rgb(0 0 0 / 0.05),
+          0 4px 6px -4px rgb(0 0 0 / 0.05);
+      }
+
+      .data-table th {
+        background-color: #f1f5f9;
+        font-weight: 600;
+        color: #334155;
+      }
+
+      .insight-card {
+        border-left: 4px solid #14b8a6;
+      }
+
+      .ai-badge {
+        background: linear-gradient(90deg, #14b8a6, #0ea5e9);
+        color: white;
+        font-size: 0.65rem;
+        padding: 1px 8px;
+        border-radius: 9999px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      }
+
+      .modern-shadow {
+        box-shadow:
+          0 10px 15px -3px rgb(15 23 42 / 0.08),
+          0 4px 6px -4px rgb(15 23 42 / 0.08);
+      }
+
+      .report-container {
+        max-width: 1280px;
+        margin: 0 auto;
+      }
+
+      .css-donut {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        background: conic-gradient(#14b8a6 0% 62%, #f59e0b 62% 100%);
+        position: relative;
+        box-shadow:
+          0 10px 15px -3px rgb(0 0 0 / 0.1),
+          0 4px 6px -4px rgb(0 0 0 / 0.1);
+      }
+
+      .css-donut::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 115px;
+        height: 115px;
+        background: white;
+        border-radius: 50%;
+      }
+
+      .donut-center {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        z-index: 10;
+      }
+
+      .css-bar-chart {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        height: 240px;
+        gap: 10px;
+        padding: 20px 10px 30px 10px;
+        border-bottom: 2px solid #e2e8f0;
+      }
+
+      .css-bar-item {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        height: 100%;
+      }
+
+      .css-bar {
+        width: 100%;
+        max-width: 42px;
+        background: linear-gradient(to top, #14b8a6, #5eead4);
+        border-radius: 6px 6px 0 0;
+        position: relative;
+        transition: all 0.2s ease;
+        box-shadow: 0 4px 6px -1px rgb(20 184 166 / 0.2);
+      }
+
+      .css-bar:hover {
+        filter: brightness(1.1);
+        box-shadow: 0 10px 15px -3px rgb(20 184 166 / 0.3);
+      }
+
+      .css-bar.peak {
+        background: linear-gradient(to top, #10b981, #34d399);
+        box-shadow: 0 4px 6px -1px rgb(16 185 129 / 0.3);
+      }
+
+      .bar-value {
+        position: absolute;
+        top: -22px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 11px;
+        font-weight: 700;
+        color: #0f172a;
+        white-space: nowrap;
+      }
+
+      .bar-date {
+        position: absolute;
+        bottom: -24px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 10px;
+        color: #64748b;
+        font-weight: 500;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-800">
+    <!-- Top Navigation -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+      <div class="max-w-screen-2xl mx-auto">
+        <div class="px-8 py-4 flex items-center justify-between">
+          <div class="flex items-center gap-x-3">
+            <div class="flex items-center gap-x-2">
+              <div class="w-9 h-9 bg-[#0F172A] rounded-xl flex items-center justify-center">
+                <span class="text-white font-bold text-2xl tracking-tighter">M</span>
+              </div>
+              <div>
+                <span class="font-display text-2xl font-semibold tracking-tighter text-[#0F172A]">MEA</span>
+                <span class="text-xs text-slate-500 block -mt-1">Marketing Execution Agency</span>
+              </div>
+            </div>
+            <div class="h-6 w-px bg-slate-200 mx-2"></div>
+            <div>
+              <span class="font-semibold text-lg">Weekly Performance Report</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-x-3">
+            <div class="flex items-center bg-white border border-slate-200 rounded-2xl px-1 py-1 text-sm">
+              <div class="px-3">
+                <span class="text-slate-500 text-xs">CLIENT</span><br />
+                <span class="font-semibold">Linda Hijab</span>
+              </div>
+              <div class="h-8 w-px bg-slate-200 mx-1"></div>
+              <div class="px-3">
+                <span class="text-slate-500 text-xs">PERIODE</span><br />
+                <span class="font-semibold">01 Apr – 30 Apr 2026</span>
+              </div>
+            </div>
+
+            <button onclick="window.print()" class="flex items-center gap-x-2 px-4 py-2.5 bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 rounded-2xl text-sm font-medium">
+              <i class="fa-solid fa-download mr-2"></i>
+              <span>Export PDF</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="max-w-screen-2xl mx-auto px-8 pt-8 pb-16 report-container">
+      <!-- HERO -->
+      <div class="mea-gradient rounded-3xl p-10 text-white mb-8 modern-shadow">
+        <div class="flex justify-between items-start">
+          <div>
+            <h1 class="font-display text-6xl font-semibold tracking-tighter leading-none mb-2">Weekly Performance<br />Report</h1>
+            <p class="text-2xl text-emerald-300 font-light tracking-tight">Linda Hijab</p>
+
+            <div class="mt-6 flex items-center gap-x-4 text-sm">
+              <div class="flex items-center gap-x-2">
+                <i class="fa-regular fa-calendar text-emerald-300"></i>
+                <span>01 Apr – 30 Apr 2026</span>
+              </div>
+              <div class="text-white/40">•</div>
+              <div>Prepared by <span class="font-semibold">MEA</span></div>
+            </div>
+          </div>
+
+          <div class="text-right">
+            <div class="inline-flex items-center gap-x-2 bg-white/10 backdrop-blur px-5 py-3 rounded-2xl">
+              <div>
+                <div class="text-xs text-emerald-300">OVERALL STATUS</div>
+                <div class="flex items-center gap-x-2 mt-0.5">
+                  <span class="text-3xl font-semibold">🟢</span>
+                  <span class="text-2xl font-semibold">Excellent</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-3 text-xs text-white/60">Last updated: 02 May 2026</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXECUTIVE SUMMARY -->
+      <div class="mb-10">
+        <div class="flex items-end justify-between mb-5">
+          <div>
+            <span class="section-header">Executive Summary</span>
+            <p class="text-slate-500 text-sm mt-1">Ringkasan performa utama • Linda Hijab (Hijab &amp; Fashion)</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+          <div class="metric-card bg-white border border-slate-100 rounded-3xl p-5 modern-shadow">
+            <div class="flex justify-between items-start">
+              <div>
+                <div class="text-xs text-slate-500 font-medium">Total GMV</div>
+                <div class="text-3xl font-semibold mt-1 tracking-tighter">Rp 2.10B</div>
+                <div class="text-xs mt-1.5 text-emerald-600">+18.4% vs last month</div>
+              </div>
+              <i class="fa-solid fa-chart-line text-2xl mt-1 text-[#14B8A6]"></i>
+            </div>
+          </div>
+
+          <div class="metric-card bg-white border border-slate-100 rounded-3xl p-5 modern-shadow">
+            <div class="flex justify-between items-start">
+              <div>
+                <div class="text-xs text-slate-500 font-medium">Total Orders</div>
+                <div class="text-3xl font-semibold mt-1 tracking-tighter">15,200</div>
+                <div class="text-xs mt-1.5 text-slate-600">AOV Rp 104,112</div>
+              </div>
+              <i class="fa-solid fa-shopping-cart text-2xl mt-1 text-[#0F172A]"></i>
+            </div>
+          </div>
+
+          <div class="metric-card bg-white border border-slate-100 rounded-3xl p-5 modern-shadow">
+            <div class="flex justify-between items-start">
+              <div>
+                <div class="text-xs text-slate-500 font-medium">Blended Ads ROI</div>
+                <div class="text-3xl font-semibold mt-1 tracking-tighter">19.6x</div>
+                <div class="text-xs mt-1.5 text-emerald-600">Live Ads 15.38x • Product Ads 23.82x</div>
+              </div>
+              <i class="fa-solid fa-bullseye text-2xl mt-1 text-[#10B981]"></i>
+            </div>
+          </div>
+
+          <div class="metric-card bg-white border border-slate-100 rounded-3xl p-5 modern-shadow">
+            <div class="flex justify-between items-start">
+              <div>
+                <div class="text-xs text-slate-500 font-medium">Channel Mix</div>
+                <div class="text-3xl font-semibold mt-1 tracking-tighter">62% TikTok</div>
+                <div class="text-xs mt-1.5 text-amber-600">Tokopedia 38%</div>
+              </div>
+              <i class="fa-solid fa-tachometer-alt text-2xl mt-1 text-[#F59E0B]"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-7 bg-white rounded-3xl p-7 modern-shadow border border-slate-100">
+            <div class="flex items-center gap-x-2 mb-4">
+              <i class="fa-solid fa-lightbulb text-amber-500"></i>
+              <span class="font-semibold text-lg">Key Highlights</span>
+            </div>
+            <div class="space-y-3 text-sm">
+              <div class="flex gap-x-3">
+                <span class="mt-1 text-emerald-500"><i class="fa-solid fa-check-circle"></i></span> 
+                <span>Live Ads mencapai ROI 15.38x dengan 4,029 orders dari hanya 44 sesi live.</span>
+              </div>
+              <div class="flex gap-x-3">
+                <span class="mt-1 text-emerald-500"><i class="fa-solid fa-check-circle"></i></span> 
+                <span>Product Ads menghasilkan GMV Rp 911.4M dengan ROI sangat tinggi 23.82x.</span>
+              </div>
+              <div class="flex gap-x-3">
+                <span class="mt-1 text-emerald-500"><i class="fa-solid fa-check-circle"></i></span> 
+                <span>GMV Live total mencapai Rp 692.2M dengan 77 sesi live sepanjang bulan.</span>
+              </div>
+              <div class="flex gap-x-3">
+                <span class="mt-1 text-rose-500"><i class="fa-solid fa-triangle-exclamation"></i></span>
+                <span>Performa Tokopedia masih tertinggal dibanding TikTok Shop (38% vs 62%).</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-white rounded-3xl p-7 modern-shadow border border-slate-100">
+            <div class="flex items-center gap-x-2 mb-4">
+              <i class="fa-solid fa-rocket text-[#14B8A6]"></i>
+              <span class="font-semibold text-lg">Top 3 Rekomendasi</span>
+            </div>
+            <div class="space-y-3 text-sm">
+              <div class="flex gap-x-3">
+                <div class="w-5 h-5 flex-shrink-0 bg-[#14B8A6] text-white text-xs font-bold rounded-full flex items-center justify-center mt-0.5">1</div>
+                <span><strong>Scale Live Ads</strong> — Pertahankan ROI 15x+ dengan menambah sesi live premium creator.</span>
+              </div>
+              <div class="flex gap-x-3">
+                <div class="w-5 h-5 flex-shrink-0 bg-[#14B8A6] text-white text-xs font-bold rounded-full flex items-center justify-center mt-0.5">2</div>
+                <span><strong>Boost Tokopedia</strong> — Alokasikan budget ads untuk meningkatkan share Tokopedia.</span>
+              </div>
+              <div class="flex gap-x-3">
+                <div class="w-5 h-5 flex-shrink-0 bg-[#14B8A6] text-white text-xs font-bold rounded-full flex items-center justify-center mt-0.5">3</div>
+                <span><strong>Creator Optimization</strong> — Fokus pada top 3 creator yang memberikan GMV tertinggi.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PERFORMANCE OVERVIEW -->
+      <div class="mb-10">
+        <div class="flex items-center justify-between mb-5">
+          <span class="section-header">Performance Overview</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <!-- Channel Mix - CSS Donut -->
+          <div class="lg:col-span-5 bg-white rounded-3xl p-6 modern-shadow border border-slate-100">
+            <div class="flex justify-between items-center mb-5">
+              <span class="font-semibold">Channel Mix (GMV)</span>
+              <span class="text-xs text-slate-400">Total: <span class="font-mono font-semibold">Rp 2.10B</span></span>
+            </div>
+
+            <div class="flex justify-center mb-6">
+              <div class="relative">
+                <div class="css-donut"></div>
+                <div class="donut-center">
+                  <div class="text-center">
+                    <div class="text-xs text-slate-500">TikTok</div>
+                    <div class="text-2xl font-bold text-[#14B8A6]">62%</div>
+                    <div class="text-xs text-amber-600 mt-0.5">Tokopedia 38%</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="flex items-center justify-between px-3 py-2 bg-slate-50 rounded-2xl">
+                <div class="flex items-center gap-x-2"><span class="w-3 h-3 rounded bg-[#14B8A6]"></span> <span>TikTok Shop</span></div>
+                <span class="font-semibold">62%</span>
+              </div>
+              <div class="flex items-center justify-between px-3 py-2 bg-slate-50 rounded-2xl">
+                <div class="flex items-center gap-x-2"><span class="w-3 h-3 rounded bg-amber-500"></span> <span>Tokopedia</span></div>
+                <span class="font-semibold">38%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Daily GMV Trend -->
+          <div class="lg:col-span-7 bg-white rounded-3xl p-6 modern-shadow border border-slate-100">
+            <div class="flex justify-between mb-4">
+              <span class="font-semibold">Daily GMV Trend (TikTok Shop)</span>
+              <span class="text-xs px-2 py-0.5 bg-emerald-100 text-emerald-700 rounded">Peak: 25 Apr • Rp 177.8M</span>
+            </div>
+
+            <div class="css-bar-chart">
+              <div class="css-bar-item">
+                <div class="bar-value">Rp 69M</div>
+                <div class="css-bar" style="height: 39%"></div>
+                <div class="bar-date">1 Apr</div>
+              </div>
+              <div class="css-bar-item">
+                <div class="bar-value">Rp 120M</div>
+                <div class="css-bar" style="height: 68%"></div>
+                <div class="bar-date">8 Apr</div>
+              </div>
+              <div class="css-bar-item">
+                <div class="bar-value">Rp 55M</div>
+                <div class="css-bar" style="height: 31%"></div>
+                <div class="bar-date">15 Apr</div>
+              </div>
+              <div class="css-bar-item">
+                <div class="bar-value">Rp 130M</div>
+                <div class="css-bar" style="height: 73%"></div>
+                <div class="bar-date">22 Apr</div>
+              </div>
+              <div class="css-bar-item">
+                <div class="bar-value" style="color: #10b981; font-weight: 700">Rp 178M</div>
+                <div class="css-bar peak" style="height: 100%"></div>
+                <div class="bar-date" style="font-weight: 600; color: #10b981">25 Apr</div>
+              </div>
+              <div class="css-bar-item">
+                <div class="bar-value">Rp 78M</div>
+                <div class="css-bar" style="height: 44%"></div>
+                <div class="bar-date">27 Apr</div>
+              </div>
+              <div class="css-bar-item">
+                <div class="bar-value">Rp 33M</div>
+                <div class="css-bar" style="height: 19%"></div>
+                <div class="bar-date">30 Apr</div>
+              </div>
+            </div>
+
+            <div class="text-center mt-1">
+              <span class="text-xs text-slate-500">Nilai dalam Juta Rupiah • Bar hijau = Peak performance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DEEP DIVE -->
+      <div class="mb-10">
+        <span class="section-header mb-5 block">Main Channel Deep Dive — TikTok Shop</span>
+
+        <div class="grid grid-cols-1 xl:grid-cols-12 gap-5">
+          <div class="xl:col-span-5 bg-white rounded-3xl p-6 modern-shadow border border-slate-100">
+            <div class="font-semibold mb-4">Best Performing Dates</div>
+            <div class="space-y-2.5 text-sm">
+              <div class="flex justify-between items-center px-4 py-3 bg-emerald-50 rounded-2xl border border-emerald-100">
+                <div>
+                  <span class="font-semibold">25 Apr 2026</span>
+                  <div class="text-xs text-emerald-600">GMV tertinggi bulan ini (Rp 177.8M)</div>
+                </div>
+                <div class="text-right font-mono font-semibold">Rp 177.8M</div>
+              </div>
+              <div class="flex justify-between items-center px-4 py-3 bg-slate-50 rounded-2xl">
+                <div>
+                  <span class="font-semibold">22 Apr 2026</span>
+                  <div class="text-xs text-slate-500">Live session peak + high AOV</div>
+                </div>
+                <div class="text-right font-mono font-semibold">Rp 129.6M</div>
+              </div>
+              <div class="flex justify-between items-center px-4 py-3 bg-slate-50 rounded-2xl">
+                <div>
+                  <span class="font-semibold">8 Apr 2026</span>
+                  <div class="text-xs text-slate-500">Strong video performance</div>
+                </div>
+                <div class="text-right font-mono font-semibold">Rp 120.6M</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="xl:col-span-7 bg-white rounded-3xl p-6 modern-shadow border border-slate-100">
+            <div class="font-semibold mb-4">Top Products by GMV</div>
+            <table class="w-full text-sm">
+              <thead>
+                <tr class="text-left text-xs text-slate-500 border-b">
+                  <th class="py-2 px-2">#</th>
+                  <th class="py-2">Product</th>
+                  <th class="py-2 text-right">GMV</th>
+                  <th class="py-2 text-center">% Kontribusi</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y text-sm">
+                <tr>
+                  <td class="py-2.5 px-2 text-xs text-slate-400">1</td>
+                  <td class="py-2.5 font-medium">Kalea Instan Hijab Rayon Bambu</td>
+                  <td class="py-2.5 text-right font-mono">Rp 879.4M</td>
+                  <td class="py-2.5 text-center text-emerald-600 font-semibold">41.8%</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-2 text-xs text-slate-400">2</td>
+                  <td class="py-2.5 font-medium">Zahra Instan Hijab O<|eos|>

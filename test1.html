@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEA Weekly TikTok Shop Performance Report - Affiliate Akademi</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600&display=swap');
+        
+        :root {
+            --primary: #6366f1;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+            line-height: 1.6;
+            color: #374151;
+            background: #f8fafc;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #6366f1, #4f46e5);
+            color: white;
+            padding: 2rem 0;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+        }
+        
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        
+        .report-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .brand-info h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 0;
+        }
+        
+        .period {
+            background: rgba(255,255,255,0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 1.75rem;
+            margin-bottom: 1.75rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+        
+        .section-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1e2937;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.25rem;
+        }
+        
+        .metric-card {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 1.25rem;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .metric-value {
+            font-size: 1.85rem;
+            font-weight: 700;
+            color: #1e2937;
+            line-height: 1.1;
+        }
+        
+        .metric-label {
+            font-size: 0.95rem;
+            color: #64748b;
+            margin-top: 0.35rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+        
+        th {
+            background: #f1e7ff;
+            color: #581c87;
+            font-weight: 600;
+            text-align: left;
+            padding: 0.85rem 1rem;
+            font-size: 0.875rem;
+        }
+        
+        td {
+            padding: 0.85rem 1rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .insight-card {
+            border-left: 5px solid #6366f1;
+            background: #f8fafc;
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .insight-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .insight-type {
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.15rem 0.65rem;
+            border-radius: 9999px;
+        }
+        
+        .risk { background: #fee2e2; color: #b91c1c; }
+        .opportunity { background: #dcfce7; color: #166534; }
+        .optimization { background: #dbeafe; color: #1e40af; }
+        
+        .footer {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.875rem;
+            color: #64748b;
+        }
+        
+        .highlight {
+            background: #fefce8;
+            padding: 0.15rem 0.4rem;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="report-header">
+                <div class="brand-info">
+                    <h1>MEA Weekly Report</h1>
+                    <p style="margin: 0.35rem 0 0; opacity: 0.95; font-size: 1.1rem;">Affiliate Akademi</p>
+                </div>
+                <div>
+                    <div class="period">Periode: 01 Januari – 07 Januari 2026</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container" style="margin-top: 2rem;">
+        
+        <!-- Ringkasan Eksekutif -->
+        <div class="section">
+            <h2 class="section-title">Ringkasan Eksekutif</h2>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">Rp 1.057.100</div>
+                    <div class="metric-label">Total GMV (TikTok)</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">3</div>
+                    <div class="metric-label">Total Orders</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">Rp 352.367</div>
+                    <div class="metric-label">AOV Blended</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">100%</div>
+                    <div class="metric-label">Channel Mix (TikTok)</div>
+                </div>
+            </div>
+            <p style="margin-top: 1.25rem; color: #64748b; font-size: 0.95rem;">
+                Data menunjukkan performa rendah dengan hanya 3 order selama periode laporan. 
+                GMV utama berasal dari produk buku Affiliate Akademi.
+            </p>
+        </div>
+        
+        <!-- Top 8 Products -->
+        <div class="section">
+            <h2 class="section-title">Top 8 Produk berdasarkan GMV</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Produk</th>
+                        <th>GMV</th>
+                        <th>Orders</th>
+                        <th>Items Sold</th>
+                        <th>% Kontribusi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Buku Kelas Affiliate Akademi dan Modul Video A-Z</td>
+                        <td><strong>Rp 704.400</strong></td>
+                        <td>2</td>
+                        <td>2</td>
+                        <td><span class="highlight">66.6%</span></td>
+                    </tr>
+                    <tr>
+                        <td>Buku Kelas Affiliate Akademi dan Modul Video A-Z</td>
+                        <td><strong>Rp 352.700</strong></td>
+                        <td>1</td>
+                        <td>1</td>
+                        <td><span class="highlight">33.4%</span></td>
+                    </tr>
+                    <tr>
+                        <td colspan="5" style="text-align:center; color:#64748b; padding: 1.25rem 0;">
+                            Data tidak tersedia untuk 6 produk lainnya (GMV = Rp 0)
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Live Ads Performance -->
+        <div class="section">
+            <h2 class="section-title">Live Ads Performance</h2>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">Rp 351.700</div>
+                    <div class="metric-label">Total Live GMV</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">78</div>
+                    <div class="metric-label">Total Live Sessions</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">Data tidak tersedia</div>
+                    <div class="metric-label">Live Ads Spend</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">Data tidak tersedia</div>
+                    <div class="metric-label">Live Ads ROI</div>
+                </div>
+            </div>
+            <p style="margin-top: 1rem; font-size: 0.9rem; color: #64748b;">
+                Mayoritas sesi live memiliki performa sangat rendah (0 GMV). Hanya 2 sesi yang menghasilkan GMV.
+            </p>
+        </div>
+        
+        <!-- Product Ads Performance -->
+        <div class="section">
+            <h2 class="section-title">Product Ads Performance</h2>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">Rp 352.700</div>
+                    <div class="metric-label">Product Ads GMV</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">Data tidak tersedia</div>
+                    <div class="metric-label">Product Ads Spend</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">Data tidak tersedia</div>
+                    <div class="metric-label">Product Ads ROI</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Tokopedia Performance -->
+        <div class="section">
+            <h2 class="section-title">Tokopedia Performance</h2>
+            <p style="color: #64748b; font-style: italic;">
+                Data tidak tersedia di export minggu ini.
+            </p>
+        </div>
+        
+        <!-- AI Insights & Recommendations -->
+        <div class="section">
+            <h2 class="section-title">AI Insights & Recommendations</h2>
+            
+            <div class="insight-card">
+                <div class="insight-header">
+                    <span class="insight-type risk">RISK</span>
+                    <strong>High Day Concentration Risk</strong>
+                </div>
+                <p>Performa sangat terkonsentrasi pada 1 minggu dengan GMV rendah. Hanya 3 order tercatat.</p>
+                <p><strong>Rekomendasi:</strong> Tingkatkan frekuensi live streaming dan konten harian untuk distribusi penjualan yang lebih merata.</p>
+            </div>
+            
+            <div class="insight-card">
+                <div class="insight-header">
+                    <span class="insight-type opportunity">OPPORTUNITY</span>
+                    <strong>Bundle Performance</strong>
+                </div>
+                <p>Produk buku memiliki potensi komisi berlapis yang tinggi (35-50%).</p>
+                <p><strong>Rekomendasi:</strong> Fokus promosi bundle buku + planner 2025 untuk meningkatkan AOV.</p>
+            </div>
+            
+            <div class="insight-card">
+                <div class="insight-header">
+                    <span class="insight-type optimization">OPTIMIZATION</span>
+                    <strong>Creator Efficiency Gap</strong>
+                </div>
+                <p>Banyak sesi live memiliki views rendah (<10).</p>
+                <p><strong>Rekomendasi:</strong> Optimalkan waktu live dan gunakan hook yang lebih kuat di 3 detik pertama.</p>
+            </div>
+            
+            <div class="insight-card">
+                <div class="insight-header">
+                    <span class="insight-type growth">GROWTH</span>
+                    <strong>Tokopedia Momentum</strong>
+                </div>
+                <p>Belum ada penjualan di Tokopedia.</p>
+                <p><strong>Rekomendasi:</strong> Mulai integrasi Tokopedia untuk diversifikasi channel.</p>
+            </div>
+        </div>
+        
+        <!-- Ringkasan Akhir -->
+        <div class="footer">
+            <div style="background: #f8fafc; padding: 1.5rem; border-radius: 12px;">
+                <h3 style="margin-top:0;">Ringkasan Singkat</h3>
+                <p><strong>Total waktu yang seharusnya dihemat dibanding cara manual:</strong> ± 4-5 jam per minggu</p>
+                
+                <h4 style="margin-bottom:0.5rem;">3 Rekomendasi Prioritas Tertinggi untuk Minggu Depan:</h4>
+                <ol style="margin:0; padding-left:1.25rem;">
+                    <li>Aktifkan fitur TikTok Go dan optimalkan 3 sesi live per hari</li>
+                    <li>Buat 5 konten pendek (15-30 detik) setiap hari dengan hook kuat</li>
+                    <li>Promosikan bundle buku + planner 2025 dengan CTA yang jelas</li>
+                </ol>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>
